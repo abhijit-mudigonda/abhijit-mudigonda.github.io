@@ -19,7 +19,7 @@ My advisor has written a [blog post][persiflage] about some of my work.
 
 ##### Preprints and prepreprints
 
-- A. S. Mudigonda. [_Potential modularity of some atypical abelian fourfolds_](type-ii.pdf). 
+- A. S. Mudigonda. [_Potential automorphy of some atypical abelian fourfolds_](type-ii.pdf). 
 - E. Assaf, A. S. Mudigonda. [_Computing Hilbert modular forms with nontrivial nebentypus_](hmf-neb.pdf). 
 - E. Assaf, A. Babei, B. Breen, S. Chari, E. Costa, J. Duque-Rosero,
 A. Horawa, J. Kieffer, A. Kulkarni, G. Molnar, A. S. Mudigonda, M. Musty, S. Schiavone, 
