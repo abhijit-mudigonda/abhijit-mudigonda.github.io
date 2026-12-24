@@ -20,10 +20,11 @@ My advisor has written a [blog post][persiflage] about some of my work.
 ##### Preprints and prepreprints
 
 - A. S. Mudigonda. [_Potential automorphy of some atypical abelian fourfolds_](type-ii.pdf). 
-- E. Assaf, A. S. Mudigonda. [_Computing Hilbert modular forms with nontrivial nebentypus_](hmf-neb.pdf). 
 - E. Assaf, A. Babei, B. Breen, S. Chari, E. Costa, J. Duque-Rosero,
 A. Horawa, J. Kieffer, A. Kulkarni, G. Molnar, A. S. Mudigonda, M. Musty, S. Schiavone, 
-S. Sethi, S. Tripp, J. Voight. _Computing with Fourier expansions of Hilbert modular forms_. In preparation.
+S. Sethi, S. Tripp, J. Voight. [_Computing graded rings of Hilbert modular forms_.](hmf-qexpansions.pdf).
+- E. Assaf, A. S. Mudigonda. [_Computing Hilbert modular forms with nontrivial nebentypus_](hmf-neb.pdf). 
+- E. Assaf, B. Breen, A. Horawa, G. Molnar, A. S. Mudigonda, J. Voight. _Computing distinguished subspaces of Hilbert modular forms_. In preparation.
 
 ##### Miscellaneous 
 - A. S. Mudigonda. [_An Efficient Reduction from QMATIME[n] to the k-Local Hamiltonians Problem_](lham-tight-complete.pdf).
